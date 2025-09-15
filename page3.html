@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists & Tables - Coder Army</title>
+</head>
+<body bgcolor="#f0f8ff">
+    <header>
+        <table width="100%" bgcolor="#6723dc">
+            <tr>
+                <td width="70%">
+                    <font color="white" size="6">
+                        <b>Coder Army Hackathon Project</b>
+                    </font>
+                </td>
+                <td align="right">
+                    <font color="white">
+                        <a href="index.html"><font color="white">Home</font></a> |
+                        <a href="page1.html"><font color="white">Intro</font></a> |
+                        <a href="page2.html"><font color="white">HTML Basics</font></a> |
+                        <a href="page3.html"><font color="white">Lists & Tables</font></a> |
+                        <a href="page4.html"><font color="white">Structure</font></a> |
+                        <a href="page5.html"><font color="white">Forms</font></a> |
+                        <a href="page6.html"><font color="white">Media</font></a>
+                    </font>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <main>
+        <table width="100%" cellpadding="20">
+            <tr>
+                <td align="center">
+                    <h1>HTML Nested Lists & Tables</h1>
+                    <img src="./assests/List_and_Table.png" alt="Lists and Tables" width="80%">
+                </td>
+            </tr>
+        </table>
+
+        <table width="90%" align="center" cellpadding="10">
+            <tr>
+                <td>
+                    <h2>HTML Lists</h2>
+                    <p>HTML lists allow web developers to group a set of related items in lists. There are three types of lists in HTML:</p>
+                    
+                    <h3>Unordered List</h3>
+                    <p>An unordered list starts with the &lt;ul&gt; tag. Each list item starts with the &lt;li&gt; tag. The list items will be marked with bullets (small black circles) by default.</p>
+                    
+                    <ul>
+                        <li>First unordered item</li>
+                        <li>Second unordered item</li>
+                        <li>Third unordered item</li>
+                    </ul>
+                    
+                    <h3>Ordered List</h3>
+                    <p>An ordered list starts with the &lt;ol&gt; tag. Each list item starts with the &lt;li&gt; tag. The list items will be marked with numbers by default.</p>
+                    
+                    <ol>
+                        <li>First ordered item</li>
+                        <li>Second ordered item</li>
+                        <li>Third ordered item</li>
+                    </ol>
+                    
+                    <h3>Nested Lists</h3>
+                    <p>Lists can be nested (list inside list) to create hierarchical structures.</p>
+                    
+                    <ol>
+                        <li>Web Development
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </li>
+                        <li>Programming Languages
+                            <ul>
+                                <li>Python</li>
+                                <li>Java</li>
+                                <li>C++</li>
+                            </ul>
+                        </li>
+                        <li>Databases
+                            <ul>
+                                <li>MySQL</li>
+                                <li>PostgreSQL</li>
+                                <li>MongoDB</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    
+                    <h2>HTML Tables</h2>
+                    <p>HTML tables allow web developers to arrange data into rows and columns. A table is defined with the &lt;table&gt; tag.</p>
+                    
+                    <p>Each table row is defined with the &lt;tr&gt; tag. A table header is defined with the &lt;th&gt; tag. By default, table headings are bold and centered. A table data/cell is defined with the &lt;td&gt; tag.</p>
+                    
+
+             <h2>Restaurant Menu</h2>
+        <table border="2" cellpadding="10" width="100%"> 
+        <thead>
+            <tr bgcolor="#9a6585">
+                <th>Category</th>
+                <th>Dish</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="4">Starters</td>
+                <td>Tomato Soup</td>
+                <td>₹15.00</td>
+            </tr>
+            <tr>
+                <td>Garlic Bread</td>
+                <td>₹40.00</td>
+            </tr>
+            <tr>
+                <td>Bruschetta</td>
+                <td>₹60.00</td>
+            </tr>
+            <tr>
+                <td>Stuffed Mushrooms</td>
+                <td>₹70.00</td>
+            </tr>
+            <tr>
+                <td rowspan="4">Main Course</td>
+                <td>Grilled Chicken</td>
+                <td>₹120.00</td>
+            </tr>
+            <tr>
+                <td>Veggie Pasta</td>
+                <td>₹100.00</td>
+            </tr>
+            <tr>
+                <td>Beef Steak</td>
+                <td>₹150.00</td>
+            </tr>
+            <tr>
+                <td>Seafood Platter</td>
+                <td>₹180.00</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Desserts</td>
+                <td>Chocolate Cake</td>
+                <td>₹150.00</td>
+            </tr>
+            <tr>
+                <td>Ice Cream</td>
+                <td>₹35.00</td>
+            </tr>
+            <tr>
+                <td rowspan="3">Beverages</td>
+                <td>Coffee</td>
+                <td>₹20.00</td>
+            </tr>
+            <tr>
+                <td>Tea</td>
+                <td>₹15.00</td>
+            </tr>
+            <tr>
+                <td>Juice</td>
+                <td>₹25.00</td>
+            </tr>
+        </tbody>
+    </table>
+    <br><br><br><br>
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        <table width="100%" bgcolor="#6723dc">
+            <tr>
+                <td align="center">
+                    <font color="white">
+                        <p>Created for Coder Army Hackathon </p>
+                        <p>Follow Coder Army: <a href="https://www.youtube.com/@CoderArmy9"><font color="white">YouTube</font></a></p>
+                    </font>
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

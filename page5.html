@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms - Coder Army</title>
+</head>
+<body bgcolor="#f0f8ff">
+    <header>
+        <table width="100%" bgcolor="#fc03af">
+            <tr>
+                <td width="70%">
+                    <font color="white" size="6">
+                        <b>Coder Army Hackathon Project</b>
+                    </font>
+                </td>
+                <td align="right">
+                    <font color="white">
+                        <a href="index.html"><font color="white">Home</font></a> |
+                        <a href="page1.html"><font color="white">Intro</font></a> |
+                        <a href="page2.html"><font color="white">HTML Basics</font></a> |
+                        <a href="page3.html"><font color="white">Lists & Tables</font></a> |
+                        <a href="page4.html"><font color="white">Structure</font></a> |
+                        <a href="page5.html"><font color="white">Forms</font></a> |
+                        <a href="page6.html"><font color="white">Media</font></a>
+                    </font>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <main>
+        <table width="100%" cellpadding="20">
+            <tr>
+                <td align="center">
+                    <h1>HTML Forms</h1>
+                    <img src="./assests/HTML-Forms.png" alt="HTML Forms" width="80%">
+                </td>
+            </tr>
+        </table>
+
+        <table width="90%" align="center" cellpadding="10">
+            <tr>
+                <td>
+                    <h2>What are HTML Forms?</h2>
+                    <p>HTML forms are used to collect user input. The user input is most often sent to a server for processing. A form is defined with the &lt;form&gt; element.</p>
+                    
+                    <h2>Form Elements</h2>
+                    <p>HTML forms contain various input elements like text fields, checkboxes, radio buttons, submit buttons, and more.</p>
+                    
+                    <h3>Text Input</h3>
+                    <form>
+                        <table cellpadding="8">
+                            <tr>
+                                <td width="150"><label for="fname">First Name:</label></td>
+                                <td><input type="text" id="fname" name="fname" placeholder="Enter your first name"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="lname">Last Name:</label></td>
+                                <td><input type="text" id="lname" name="lname" placeholder="Enter your last name"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="email">Email:</label></td>
+                                <td><input type="email" id="email" name="email" placeholder="Enter your email"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="password">Password:</label></td>
+                                <td><input type="password" id="password" name="password" placeholder="Enter your password"></td>
+                            </tr>
+                        </table>
+                        
+                        <h3>Radio Buttons</h3>
+                        <p>Select your skill level:</p>
+                        <input type="radio" id="beginner" name="skill_level" value="beginner">
+                        <label for="beginner">Beginner</label><br>
+                        <input type="radio" id="intermediate" name="skill_level" value="intermediate">
+                        <label for="intermediate">Intermediate</label><br>
+                        <input type="radio" id="advanced" name="skill_level" value="advanced">
+                        <label for="advanced">Advanced</label>
+                        
+                        <h3>Checkboxes</h3>
+                        <p>Select topics you're interested in:</p>
+                        <input type="checkbox" id="html" name="interest" value="html">
+                        <label for="html">HTML</label><br>
+                        <input type="checkbox" id="css" name="interest" value="css">
+                        <label for="css">CSS</label><br>
+                        <input type="checkbox" id="js" name="interest" value="js">
+                        <label for="js">JavaScript</label><br>
+                        <input type="checkbox" id="python" name="interest" value="python">
+                        <label for="python">Python</label>
+                        
+                        <h3>Dropdown Menu</h3>
+                        <label for="country">Select your country:</label>
+                        <select id="country" name="country">
+                            <option value="">--Please choose an option--</option>
+                            <option value="india">India</option>
+                            <option value="usa">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="canada">Canada</option>
+                            <option value="australia">Australia</option>
+                        </select>
+                        
+                        <h3>Textarea</h3>
+                        <label for="message">Your Message:</label><br>
+                        <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here..."></textarea>
+                        
+                        <h3>Submit Button</h3>
+                        <input type="submit" value="Submit Form">
+                    </form>
+                    
+                    <h2>Complete Form Example</h2>
+                    <p>Here's a complete registration form that combines all these elements:</p>
+                    
+                    <form>
+                        <fieldset>
+                            <legend>Registration Form</legend>
+                            <table cellpadding="8">
+                                <tr>
+                                    <td width="150"><label for="fullname">Full Name:</label></td>
+                                    <td><input type="text" id="fullname" name="fullname" placeholder="Enter your full name"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="email2">Email:</label></td>
+                                    <td><input type="email" id="email2" name="email2" placeholder="Enter your email"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="pwd">Password:</label></td>
+                                    <td><input type="password" id="pwd" name="pwd" placeholder="Create a password"></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Gender:</label></td>
+                                    <td>
+                                        <input type="radio" id="male" name="gender" value="male">
+                                        <label for="male">Male</label>
+                                        <input type="radio" id="female" name="gender" value="female">
+                                        <label for="female">Female</label>
+                                        <input type="radio" id="other" name="gender" value="other">
+                                        <label for="other">Other</label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label for="birthdate">Date of Birth:</label></td>
+                                    <td><input type="date" id="birthdate" name="birthdate"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="country2">Country:</label></td>
+                                    <td>
+                                        <select id="country2" name="country2">
+                                            <option value="">--Select Country--</option>
+                                            <option value="india">India</option>
+                                            <option value="usa">United States</option>
+                                            <option value="uk">United Kingdom</option>
+                                            <option value="canada">Canada</option>
+                                            <option value="australia">Australia</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label>Interests:</label></td>
+                                    <td>
+                                        <input type="checkbox" id="webdev" name="interests" value="webdev">
+                                        <label for="webdev">Web Development</label><br>
+                                        <input type="checkbox" id="mobile" name="interests" value="mobile">
+                                        <label for="mobile">Mobile Development</label><br>
+                                        <input type="checkbox" id="data" name="interests" value="data">
+                                        <label for="data">Data Science</label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label for="bio">Bio:</label></td>
+                                    <td><textarea id="bio" name="bio" rows="4" cols="40" placeholder="Tell us about yourself..."></textarea></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="avatar">Profile Picture:</label></td>
+                                    <td><input type="file" id="avatar" name="avatar"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="favcolor">Favorite Color:</label></td>
+                                    <td><input type="color" id="favcolor" name="favcolor" value="#0088cc"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="website">Website:</label></td>
+                                    <td><input type="url" id="website" name="website" placeholder="https://example.com"></td>
+                                </tr>
+                                <tr>
+                                    <td></td>
+                                    <td>
+                                        <input type="submit" value="Register">
+                                        <input type="reset" value="Clear Form">
+                                    </td>
+                                </tr>
+                            </table>
+                        </fieldset>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        <table width="100%" bgcolor="#fc03af">
+            <tr>
+                <td align="center">
+                    <font color="white">
+                        <p>Created for Coder Army Hackathon </p>
+                        <p>Follow Coder Army: <a href="https://www.youtube.com/@CoderArmy9"><font color="white">YouTube</font></a></p>
+                    </font>
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>
